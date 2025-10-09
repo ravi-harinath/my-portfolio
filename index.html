@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravi Harinath | Ruby on Rails Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Ravi Harinath</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <button id="theme-toggle" class="theme-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section fade-in">
+    <h2>About Me</h2>
+    <p>
+      Hello! I'm <strong>Ravi Harinath</strong>, a passionate <strong>Ruby on Rails Developer</strong>
+      from Hyderabad, India. I have over 4 years of professional experience in
+      software development, currently working at <strong>Cloudraize IT Services Pvt Ltd</strong>.
+    </p>
+    <p>
+      I specialize in developing scalable web applications, building RESTful APIs, and collaborating
+      with front-end teams to deliver seamless user experiences.
+    </p>
+    <div class="social-links">
+      <a href="mailto:raviharinath@outlook.com" target="_blank"><i class="fas fa-envelope"></i> Email</a>
+      <a href="https://linkedin.com/in/harinathravi" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://github.com/ravi-harinath" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section fade-in">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>KonnectzIT</h3>
+        <p>
+          A no-code automation platform that integrates workflows between multiple applications.
+          Built using Ruby on Rails, React.js, PostgreSQL, and Sidekiq.
+        </p>
+      </div>
+      <div class="project-card">
+        <h3>Gift In Time</h3>
+        <p>
+          A web app for sending personalized gifts and cards worldwide, including calendar-based reminders.
+        </p>
+      </div>
+      <div class="project-card">
+        <h3>AmpYourGood</h3>
+        <p>
+          A charity campaign platform enabling users to donate goods directly for social causes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section fade-in">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fab fa-ruby"></i><h3>Ruby on Rails</h3></div>
+      <div class="skill-card"><i class="fas fa-database"></i><h3>PostgreSQL</h3></div>
+      <div class="skill-card"><i class="fab fa-react"></i><h3>React.js</h3></div>
+      <div class="skill-card"><i class="fas fa-code"></i><h3>RESTful APIs</h3></div>
+      <div class="skill-card"><i class="fab fa-js-square"></i><h3>JavaScript</h3></div>
+      <div class="skill-card"><i class="fas fa-vial"></i><h3>RSpec / Capybara</h3></div>
+      <div class="skill-card"><i class="fab fa-git-alt"></i><h3>Git & GitHub</h3></div>
+      <div class="skill-card"><i class="fab fa-css3-alt"></i><h3>Tailwind CSS</h3></div>
+      <div class="skill-card"><i class="fas fa-tasks"></i><h3>Sidekiq</h3></div>
+      <div class="skill-card"><i class="fab fa-python"></i><h3>Python</h3></div>
+      <div class="skill-card"><i class="fab fa-aws"></i><h3>AWS</h3></div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume" class="section fade-in">
+    <h2>Resume</h2>
+    <div class="resume-box">
+      <p>Download my updated resume below:</p>
+      <a href="Ravi_Harinath.pdf" class="btn" download>
+        <i class="fas fa-file-download"></i> Download Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section fade-in">
+    <h2>Contact Me</h2>
+    <form id="contactForm" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formMessage" class="success-message"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ravi Harinath. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
