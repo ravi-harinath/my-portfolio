@@ -1,4 +1,4 @@
-# 🌐 Portfolio Website – Ravi Harinath
+# 🌐 Ravi Harinath
 
 ---
 
